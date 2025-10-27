@@ -12,7 +12,7 @@ This project is a dynamic portfolio generator that allows users to create and ma
 ## 📱 Application Preview
 
 ![Portfolio Generator Dashboard](./dashboard-preview.png)
-*Add a screenshot of your portfolio generator dashboard here*
+
 
 ## 🔗 Related Projects
 
